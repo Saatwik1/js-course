@@ -11,6 +11,7 @@ Instructions:
 
 function toStr(value) {
   // write your code here
+  return String(value);
 }
 
 module.exports = toStr;

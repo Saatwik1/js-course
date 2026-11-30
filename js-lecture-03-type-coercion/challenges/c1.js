@@ -14,6 +14,12 @@ Instructions:
 
 function compareValues(a, b) {
   // write your code here
+  let obj={
+    loose:a==b?true:false,
+    strict:a===b?true:false,
+    sameType:typeof(a)===typeof(b)?true:false
+  };
+  return obj;
 }
 
 module.exports = compareValues;

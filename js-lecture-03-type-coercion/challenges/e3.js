@@ -11,6 +11,7 @@ Instructions:
 
 function isValidNumber(value) {
   // write your code here
+  return typeof(value)==="number" && !Number.isNaN(value);
 }
 
 module.exports = isValidNumber;

@@ -10,6 +10,7 @@ Instructions:
 
 function safeAdd(a, b) {
   // write your code here
+  return Number(a)+Number(b);
 }
 
 module.exports = safeAdd;

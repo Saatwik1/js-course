@@ -11,6 +11,7 @@ Instructions:
 
 function toNumber(value) {
   // write your code here
+  return Number(value);
 }
 
 module.exports = toNumber;

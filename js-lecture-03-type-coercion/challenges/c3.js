@@ -12,6 +12,13 @@ Instructions:
 
 function cleanInput(input) {
   // write your code here
+   let {name, age, active} = input;
+
+  return {
+    name: String(name).trim(),
+    age: Number.isNaN(Number(age)) ? 0 : Number(age),
+    active: active === true || active === "true"
+  };
 }
 
 module.exports = cleanInput;

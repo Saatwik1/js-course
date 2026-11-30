@@ -13,6 +13,23 @@ Instructions:
 
 function parseAndCalc(a, b, operator) {
   // write your code here
+    a = Number(a);
+  b = Number(b);
+
+  if (Number.isNaN(a) || Number.isNaN(b)) {
+    return "Invalid input";
+  }
+
+  if (operator === "+") {
+    return a + b;
+  } else if (operator === "-") {
+    return a - b;
+  } else if (operator === "*") {
+    return a * b;
+  } else if (operator === "/") {
+    return b === 0 ? "Cannot divide by zero" : a / b;
+  }
+
 }
 
 module.exports = parseAndCalc;

@@ -11,6 +11,7 @@ Instructions:
 
 function toBool(value) {
   // write your code here
+  return Boolean(value);
 }
 
 module.exports = toBool;
