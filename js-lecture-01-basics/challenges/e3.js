@@ -9,6 +9,7 @@ Instructions:
 */
 
 function addTwo(a, b) {
+  return a+b;
   // write your code here
 }
 

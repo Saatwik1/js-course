@@ -9,7 +9,9 @@ Instructions:
 */
 
 function isTeen(age) {
+  
   // write your code here
+  return age>=13 && age<=17;
 }
 
 module.exports = isTeen;

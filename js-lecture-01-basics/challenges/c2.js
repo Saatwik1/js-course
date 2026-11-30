@@ -12,6 +12,10 @@ Instructions:
 
 function swapValues(obj) {
   // write your code here
+   return {
+    a: obj.b,
+    b: obj.a
+  };
 }
 
 module.exports = swapValues;

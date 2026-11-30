@@ -10,6 +10,7 @@ Instructions:
 
 function fullName(firstName, lastName) {
   // write your code here
+  return `${firstName} ${lastName}`;
 }
 
 module.exports = fullName;

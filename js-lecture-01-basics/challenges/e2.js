@@ -12,6 +12,15 @@ Instructions:
 
 function createUser() {
   // write your code here
+   let name = "Ali";
+  let age = 20;
+  let isStudent = true;
+
+  return {
+    name,
+    age,
+    isStudent
+  };
 }
 
 module.exports = createUser;

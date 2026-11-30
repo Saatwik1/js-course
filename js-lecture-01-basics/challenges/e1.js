@@ -10,6 +10,7 @@ Instructions:
 
 function sayHello(name) {
   // write your code here
+   return `Hello, ${name}`;
 }
 
 module.exports = sayHello;

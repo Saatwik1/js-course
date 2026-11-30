@@ -13,6 +13,7 @@ Instructions:
 
 function describeTypes(values) {
   // write your code here
+   return values.map((ele) => `${ele} is a ${typeof ele}`);
 }
 
 module.exports = describeTypes;
