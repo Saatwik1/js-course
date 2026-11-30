@@ -15,7 +15,12 @@ Instructions:
 */
 
 function buildProfile(firstName, lastName, age, country) {
-  // write your code here
+  return {
+    fullName: firstName+" "+lastName,
+    age,
+    country,
+    isAdult: age >= 18
+  };
 }
 
 module.exports = buildProfile;
