@@ -10,6 +10,7 @@ Instructions:
 
 function isMissing(value) {
   // write your code here
+  return value==null || value==undefined? true:false;
 }
 
 module.exports = isMissing;

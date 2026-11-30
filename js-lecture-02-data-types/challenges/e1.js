@@ -11,6 +11,7 @@ Instructions:
 
 function getType(value) {
   // write your code here
+  return typeof(value);
 }
 
 module.exports = getType;

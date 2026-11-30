@@ -10,6 +10,7 @@ Instructions:
 
 function calcTotal(price, quantity) {
   // write your code here
+  return price*quantity;
 }
 
 module.exports = calcTotal;

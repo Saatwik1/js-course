@@ -13,6 +13,15 @@ Instructions:
 
 function calcBill(amount, tipPercent, splitBy) {
   // write your code here
+   let tip = (amount * tipPercent) / 100;
+  let total = amount + tip;
+  let perPerson = total / splitBy;
+
+  return {
+    tip: Number(tip.toFixed(2)),
+    total: Number(total.toFixed(2)),
+    perPerson: Number(perPerson.toFixed(2))
+  };
 }
 
 module.exports = calcBill;

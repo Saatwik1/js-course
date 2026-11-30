@@ -10,6 +10,7 @@ Instructions:
 
 function buildGreeting(name, age) {
   // write your code here
+  return `My name is ${name} and I am ${age} years old` ;
 }
 
 module.exports = buildGreeting;

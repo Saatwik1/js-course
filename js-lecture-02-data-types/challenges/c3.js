@@ -13,6 +13,13 @@ Instructions:
 
 function convertTemp(value, unit) {
   // write your code here
+   let result = unit === "C" ? (value * 9/5) + 32 : (value - 32) * 5/9;
+
+  return {
+    result: Number(result.toFixed(1)),
+    from: unit,
+    to: unit === "C" ? "F" : "C"
+  };
 }
 
 module.exports = convertTemp;

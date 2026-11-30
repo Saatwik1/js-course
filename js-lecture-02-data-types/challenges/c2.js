@@ -13,6 +13,9 @@ Instructions:
 
 function describeProduct(name, price, quantity, inStock) {
   // write your code here
+  let status = inStock ? "In Stock" : "Out of Stock";
+
+  return `Product: ${name} | Price: Rs.${price} | Qty: ${quantity} | Status: ${status}`;
 }
 
 module.exports = describeProduct;
